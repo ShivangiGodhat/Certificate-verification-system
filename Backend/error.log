@@ -1,0 +1,184 @@
+2026-03-06 14:27:16 [[32minfo[39m]: Server started on port 5000 {
+  "category": "SYSTEM",
+  "event": "SERVER_STARTED",
+  "data": {
+    "port": "5000",
+    "environment": "development",
+    "nodeVersion": "v24.12.0"
+  },
+  "service": "certificate-verification-system"
+}
+🚀 Server running on port 5000
+📝 Environment: development
+2026-03-06 14:27:16 [[32minfo[39m]: Connected to MongoDB successfully {
+  "category": "SYSTEM",
+  "event": "DATABASE_CONNECTED",
+  "service": "certificate-verification-system"
+}
+ValidationError: The 'X-Forwarded-For' header is set but the Express 'trust proxy' setting is false (default). This could indicate a misconfiguration which would prevent express-rate-limit from accurately identifying users. See https://express-rate-limit.github.io/ERR_ERL_UNEXPECTED_X_FORWARDED_FOR/ for more information.
+    at Object.xForwardedForHeader (C:\Users\DELL\Desktop\Certificate-verification-system\Backend\node_modules\express-rate-limit\dist\index.cjs:185:13)
+    at wrappedValidations.<computed> [as xForwardedForHeader] (C:\Users\DELL\Desktop\Certificate-verification-system\Backend\node_modules\express-rate-limit\dist\index.cjs:397:22)
+    at Object.keyGenerator (C:\Users\DELL\Desktop\Certificate-verification-system\Backend\node_modules\express-rate-limit\dist\index.cjs:658:20)
+    at C:\Users\DELL\Desktop\Certificate-verification-system\Backend\node_modules\express-rate-limit\dist\index.cjs:710:32
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\DELL\Desktop\Certificate-verification-system\Backend\node_modules\express-rate-limit\dist\index.cjs:691:5 {
+  code: 'ERR_ERL_UNEXPECTED_X_FORWARDED_FOR',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNEXPECTED_X_FORWARDED_FOR/'
+}
+2026-03-06 14:30:56 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:30:56 [[32minfo[39m]: GET /manifest.json 404 - 5ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787656867_11jz08qow",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 5,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:04 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:04 [[32minfo[39m]: GET /manifest.json 404 - 2ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787664462_gip5g6e9x",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 2,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:15 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:15 [[32minfo[39m]: GET /manifest.json 404 - 1ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787675171_7pr5hfvxo",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 1,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:16 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:16 [[32minfo[39m]: GET /manifest.json 404 - 2ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787676373_qzugt7ecy",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 2,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:47 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:31:47 [[32minfo[39m]: GET /manifest.json 404 - 2ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787707364_wwfnk55x7",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 2,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:33:47 [[33mwarn[39m]: Route not found: GET /manifest.json {
+  "category": "APPLICATION",
+  "event": "ROUTE_NOT_FOUND",
+  "ipAddress": "::1",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json"
+  },
+  "service": "certificate-verification-system"
+}
+2026-03-06 14:33:47 [[32minfo[39m]: GET /manifest.json 404 - 2ms {
+  "category": "APPLICATION",
+  "event": "HTTP_REQUEST",
+  "requestId": "req_1772787827512_wy5b8f20f",
+  "userId": "anonymous",
+  "ipAddress": "::1",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+  "metadata": {
+    "method": "GET",
+    "endpoint": "/manifest.json",
+    "statusCode": 404,
+    "responseTime": 2,
+    "contentLength": "43"
+  },
+  "service": "certificate-verification-system"
+}
+^C
